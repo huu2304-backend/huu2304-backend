@@ -43,11 +43,8 @@ Testing: JUnit, Mockito
 ✅ Làm việc tốt trong team Agile  
 
 ## 🌐 Kết Nối Với Tôi
-- 📧 Email: your-email@example.com
-- 💼 LinkedIn: [your-linkedin-profile](https://linkedin.com)
-- 🐦 Twitter: [@your-twitter](https://twitter.com)
-- 📝 Blog: [your-blog](https://your-blog.com)
-
+- 📧 Email: huu2342300@gmail.com
+- facebook:https://www.facebook.com/nghuu2003
 ## 📖 Đang Học & Phát Triển
 - 🔄 Spring Cloud & Microservices Architecture
 - 🐳 Kubernetes & Container Orchestration
